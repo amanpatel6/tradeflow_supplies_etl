@@ -6,7 +6,7 @@ Install the following tools before getting started:
 
 - **uv** — Python package manager: https://docs.astral.sh/uv/getting-started/installation/
 - **just** — Command runner: https://just.systems/man/en/installation.html
-	- You may need to install `homebrew` (on mac) or `Chocolatey` (on windows) in order to install `just`
+	- You may need to install `homebrew` (on mac) in order to install `just`
 
 
 ## Setup
