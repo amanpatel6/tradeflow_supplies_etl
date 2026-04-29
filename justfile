@@ -25,7 +25,7 @@ setup:
     echo "Virtual environment ready."
     echo ""
 
-	# Validate Python environment
+    # Validate Python environment
     echo "Testing Python environment..."
     uv run python -c "print('Python environment ready.')"
     echo ""
@@ -58,5 +58,5 @@ setup:
         exit 1
     fi
 
-	# Final
+    # Final
     echo "=== Setup complete. You're ready to start! ==="
