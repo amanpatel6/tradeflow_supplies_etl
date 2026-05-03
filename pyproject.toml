@@ -4,4 +4,12 @@ version = "0.1.0"
 description = "Template for Data Engineering interview case"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "dbt-duckdb>=1.10.1",
+    "dlt[parquet]>=1.26.0",
+    "duckdb>=1.5.2",
+    "marimo>=0.23.4",
+    "pandas>=3.0.2",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.1",
+]
